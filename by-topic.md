@@ -284,7 +284,7 @@
 ## 3d 
 
 - [pixiv/three-vrm](https://github.com/pixiv/three-vrm) - Use VRM on Three.js
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
 ## agent 
@@ -323,7 +323,7 @@
 
 ## agent-skills 
 
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent.
 - [Leonxlnx/cook](https://github.com/Leonxlnx/cook) - Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
@@ -536,7 +536,7 @@
 ## ai-agents 
 
 - [chetanchet/bareweb](https://github.com/chetanchet/bareweb) - A 2.48 MB browser built from scratch in Rust — zero crates.io deps, 18-tool MCP server, dual privacy/compat profiles, and Flexbox/FreeType rendering.
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - [folke/zaly](https://github.com/folke/zaly) - Code your coding agent
 - [pierridotite/web-agent-testers](https://github.com/pierridotite/web-agent-testers) - AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.
@@ -928,7 +928,7 @@
 
 ## claude-code 
 
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent.
 - [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) - See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.
 - [pierridotite/web-agent-testers](https://github.com/pierridotite/web-agent-testers) - AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.
@@ -981,7 +981,7 @@
 - [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) - Free, open-source agentic development environment (ADE) for Claude Code, Codex, Cursor and more
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) - Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & a
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-- [tninja/ai-code-interface.el](https://github.com/tninja/ai-code-interface.el) - Unified Emacs interface supporting OpenAI Codex, Antigravity CLI, Claude Code, Pi agent, Muse Code, and more
+- [tninja/ai-code-interface.el](https://github.com/tninja/ai-code-interface.el) - Emacs ADE interface supporting OpenAI Codex, Antigravity CLI, Claude Code, Pi agent, Muse Code, and more
 - [graykode/abtop](https://github.com/graykode/abtop) - Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time.
 - [KiryuuLight/zellij-attention](https://github.com/KiryuuLight/zellij-attention) - Zellij plugin that adds notification icons to tab names when panes need attention. Designed for Claude Code.
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
@@ -1035,7 +1035,7 @@
 
 ## claude-skills 
 
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent.
 - [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.
 - [codeaashu/claude-code](https://github.com/codeaashu/claude-code) - Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows 
@@ -1526,7 +1526,7 @@
 
 ## docker 
 
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [floci-io/floci](https://github.com/floci-io/floci) - Light, fluffy, and always free - The AWS Local Emulator alternative
 - [dragonflyoss/nydus](https://github.com/dragonflyoss/nydus) - Nydus - a reliable, high-performance on-demand load filesytem framework for container image and data distribution.
 - [t8y2/dbx](https://github.com/t8y2/dbx) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 
@@ -1660,7 +1660,7 @@
 - [lorniu/mpvi](https://github.com/lorniu/mpvi) - Watch video and take interactive video notes in Emacs.
 - [protesilaos/dotfiles](https://github.com/protesilaos/dotfiles) - Configuration files for Emacs, tiling window managers, and related for Linux. Managed with GNU Stow.
 - [howardabrams/hamacs](https://github.com/howardabrams/hamacs) - My personal VIM-like configuration of Emacs inspired by Doom and Spacemacs.
-- [tninja/ai-code-interface.el](https://github.com/tninja/ai-code-interface.el) - Unified Emacs interface supporting OpenAI Codex, Antigravity CLI, Claude Code, Pi agent, Muse Code, and more
+- [tninja/ai-code-interface.el](https://github.com/tninja/ai-code-interface.el) - Emacs ADE interface supporting OpenAI Codex, Antigravity CLI, Claude Code, Pi agent, Muse Code, and more
 - [bbatsov/solarized-emacs](https://github.com/bbatsov/solarized-emacs) - The Solarized colour theme, ported to Emacs.
 - [NicolasPetton/Indium](https://github.com/NicolasPetton/Indium) - A JavaScript development environment for Emacs
 - [protesilaos/fontaine](https://github.com/protesilaos/fontaine) - Set Emacs font configurations using presets
@@ -1962,7 +1962,7 @@
 
 ## godot 
 
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 - [godotengine/godot](https://github.com/godotengine/godot) - Godot Engine – Multi-platform 2D and 3D game engine
 - [borndotcom/react-native-godot](https://github.com/borndotcom/react-native-godot) - React Native Godot - Embed Godot Engine in React Native apps
 
@@ -2341,7 +2341,7 @@
 
 ## kubernetes 
 
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management
 - [bjarneo/ku](https://github.com/bjarneo/ku) - A fast, keyboard-driven Kubernetes TUI. Browse any resource, edit objects, follow logs, and shell into pods.
@@ -2435,7 +2435,7 @@
 - [makoni/swift-adwaita](https://github.com/makoni/swift-adwaita) - An imperative Swift 6 wrapper for GTK4 and libadwaita, designed for building native GNOME desktop applications.
 - [x86sim/x86sim](https://github.com/x86sim/x86sim) - iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC. Run Apple's simulators and real macOS and iOS; build, test and debug your apps, by hand or with an AI agent. GPU graphics, no 
 - [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 - [agent-sh/computer-use-linux](https://github.com/agent-sh/computer-use-linux) - Native Linux desktop control for AI agents (MCP, Pi, CLI): semantic AT-SPI trees, screenshots, window targeting, and input across GNOME, KDE, Hyprland, niri, COSMIC, i3, Sway, labwc and other wlroots 
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
@@ -2733,7 +2733,7 @@
 ## macos 
 
 - [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
 - [majd/ipatool](https://github.com/majd/ipatool) - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
@@ -2855,7 +2855,7 @@
 ## mcp 
 
 - [chetanchet/bareweb](https://github.com/chetanchet/bareweb) - A 2.48 MB browser built from scratch in Rust — zero crates.io deps, 18-tool MCP server, dual privacy/compat profiles, and Flexbox/FreeType rendering.
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [vercel-labs/ui](https://github.com/vercel-labs/ui) - A library of behaviors for agents to build and drive the next generation of user interfaces.
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
@@ -3451,7 +3451,7 @@
 
 ## others 
 
-- [34306/jinsb](https://github.com/34306/jinsb) - 
+- [34306/jinsb](https://github.com/34306/jinsb) - a random injection tool for sb and apps
 - [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) - Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export.
 - [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) - AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
 - [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) - A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
@@ -3739,7 +3739,7 @@
 - [SystemCrafters/crafted-emacs](https://github.com/SystemCrafters/crafted-emacs) - A sensible base Emacs configuration.
 - [straight-tamago/misaka26](https://github.com/straight-tamago/misaka26) - iOS /iPadOS 16.0 - 26.1, An ultimate customization tool, uilitizing the bug that makes TrollRestore possible.
 - [mhayashi1120/Emacs-wgrep](https://github.com/mhayashi1120/Emacs-wgrep) - Writable grep buffer and apply the changes to files
-- [emacs-straight/embark-consult](https://github.com/emacs-straight/embark-consult) - Mirror of the embark-consult package from GNU ELPA, current as of 2026-12-31
+- [emacs-straight/embark-consult](https://github.com/emacs-straight/embark-consult) - Mirror of the embark-consult package from GNU ELPA, current as of 2027-01-01
 - [karthink/gptel-quick](https://github.com/karthink/gptel-quick) - Quick LLM lookups in Emacs
 - [tobi/try-cli](https://github.com/tobi/try-cli) - try - fresh directories for every vibe. Your experiments deserve a home. 🏠
 - [DogLooksGood/.emacs.d](https://github.com/DogLooksGood/.emacs.d) - 
@@ -5469,11 +5469,11 @@
 
 ## unity 
 
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 
 ## unreal-engine 
 
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) - Professional Blender 5.3 skills for AI agents
 
 ## vibe-coding 
 
@@ -5666,7 +5666,7 @@
 
 ## windows 
 
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
 - [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) - Fast and lightweight DB Client made in Rust and GPUI.
 - [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
